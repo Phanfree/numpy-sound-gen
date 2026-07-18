@@ -1,0 +1,21 @@
+# Audio (Ein-/Ausgaben werden nicht eingecheckt)
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.aif
+*.aiff
+
+# generierte Vergleichs-Bilder
+*.png
+
+# Demo-Ordner
+geräusche/
+wav_in/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
